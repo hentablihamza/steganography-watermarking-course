@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+title: "Steganography and Watermarking: a short hands-on course"
+message: "If you use these materials, please cite them using the metadata below."
+type: software
+authors:
+  - family-names: Hentabli
+    given-names: Hamza
+    orcid: "https://orcid.org/0000-0002-9530-2815"
+repository-code: "https://github.com/hentablihamza/steganography-watermarking-course"
+url: "https://github.com/hentablihamza/steganography-watermarking-course"
+abstract: >
+  A short, 6-notebook Jupyter course in image steganography and digital
+  watermarking: LSB text and image hiding, PSNR and a first look at
+  steganalysis, visible and invisible spatial watermarks, a fragile
+  tamper-detection demo, and a robust mid-band DCT watermark, all
+  illustrated on a small set of images including a sample diploma.
+  Used for teaching undergraduate L3 students at the University of Médéa.
+  Every notebook implements the key steps in NumPy and runs in Google
+  Colab and fully offline from cached images.
+keywords:
+  - steganography
+  - watermarking
+  - digital watermarking
+  - LSB
+  - PSNR
+  - DCT
+  - image processing
+  - NumPy
+  - education
+  - tutorial
+date-released: "2026-12-01"
